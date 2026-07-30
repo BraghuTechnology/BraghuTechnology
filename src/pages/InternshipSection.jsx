@@ -550,7 +550,7 @@ export default function InternshipsSection() {
           <span className="reveal-up inline-block font-nunito font-bold text-[12px] sm:text-[16px] tracking-[0.15em] uppercase text-[#EE8856] mb-4 sm:mb-6">
             Career Tracks
           </span>
-          <h1 className="reveal-up font-museo font-normal text-white text-[26px] sm:text-[56px] lg:text-[60px] leading-[1.15] sm:leading-tight mb-4 sm:mb-6">
+          <h1 className="reveal-up font-museo font-normal text-white text-[26px] sm:text-[56px] lg:text-[60px] leading-[1.15] sm:leading-tight mb-4 sm:mb-6 font-[MuseoModerno]">
             Real Work. Real Skills.
             <br className="hidden sm:block" />
             <span className="text-[#EE8856] block sm:inline mt-1 sm:mt-0" style={{ textShadow:"0 0 40px rgba(238,136,86,0.3)" }}>
@@ -635,7 +635,7 @@ export default function InternshipsSection() {
             <span className="reveal-up inline-block font-nunito font-bold text-[12px] sm:text-[16px] tracking-[0.15em] uppercase text-[#EE8856] mb-3 sm:mb-4">
               Internship Programs
             </span>
-            <h2 className="reveal-up font-museo font-normal text-white text-[24px] sm:text-[44px] leading-tight mb-2 sm:mb-3">
+            <h2 className="reveal-up font-museo font-normal text-white text-[24px] sm:text-[44px] leading-tight mb-2 sm:mb-3 font-[MuseoModerno]">
               Pick Your Track. Start Building.
             </h2>
             <p className="reveal-up font-nunito text-white/60 text-[13px] sm:text-[15px] max-w-[500px] mx-auto px-2 sm:px-0">
@@ -788,7 +788,7 @@ export default function InternshipsSection() {
             <span className="reveal-up inline-block font-nunito font-bold text-[12px] sm:text-[16px] tracking-[0.15em] uppercase text-[#EE8856] mb-3 sm:mb-4">
               Verified Credential
             </span>
-            <h2 className="reveal-up font-museo font-normal text-white text-[26px] sm:text-[44px] leading-tight mb-3 sm:mb-4">
+            <h2 className="reveal-up font-museo font-normal text-white text-[26px] sm:text-[44px] leading-tight mb-3 sm:mb-4 font-[MuseoModerno]">
               What You'll Walk Away With
             </h2>
           </div>
@@ -826,7 +826,7 @@ export default function InternshipsSection() {
           <span className="reveal-up font-nunito font-bold text-[12px] sm:text-[16px] tracking-[0.15em] uppercase text-[#EE8856] block mb-4 sm:mb-5">
             Ready to Start?
           </span>
-          <h2 className="reveal-up font-museo font-normal text-white text-[24px] sm:text-[48px] leading-tight mb-4 sm:mb-5">
+          <h2 className="reveal-up font-museo font-normal text-white text-[24px] sm:text-[48px] leading-tight mb-4 sm:mb-5 font-[MuseoModerno]">
             Stop Watching Tutorials.
             <br className="hidden sm:block" />
             <span className="text-[#EE8856] block sm:inline mt-1 sm:mt-0" style={{ textShadow:"0 0 40px rgba(238,136,86,0.3)" }}>

@@ -221,13 +221,13 @@ export default function FaqSection() {
 
         {/* Header */}
         <div className="text-center mb-10 sm:mb-14">
-          <span className="inline-block font-nunito font-semibold text-[13px] sm:text-[16px] tracking-[0.15em] uppercase text-[#EE8856] mb-3 sm:mb-4 font-[MuseoModerno]">
+          <span className="inline-block font-nunito font-semibold text-[13px] sm:text-[16px] tracking-[0.15em] uppercase text-[#EE8856] mb-3 sm:mb-4 ">
             Got questions?
           </span>
           <h2 className="font-museo font-normal text-white text-[26px] sm:text-[40px] lg:text-[56px] leading-tight font-[MuseoModerno]">
             Frequently Asked Questions
           </h2>
-          <p className="font-nunito text-white/70 text-[14px] sm:text-[17px] mt-2 sm:mt-3 px-2 font-[MuseoModerno]">
+          <p className="font-nunito text-white/70 text-[14px] sm:text-[17px] mt-2 sm:mt-3 px-2 ">
             The answers our community asks for most.
           </p>
         </div>

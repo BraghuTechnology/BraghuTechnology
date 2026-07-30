@@ -467,7 +467,7 @@ export default function AboutUsSection() {
         <RingCluster side="right" />
 
         <div className="relative z-10 w-full max-w-[860px] mx-auto px-6 pt-24 pb-16 text-center">
-          <span className="reveal-up inline-block font-nunito font-bold text-[16px] sm:text-[16px] tracking-[0.15em] uppercase text-[#EE8856] mb-6 font-[MuseoModerno]">
+          <span className="reveal-up inline-block font-nunito font-bold text-[16px] sm:text-[16px] tracking-[0.15em] uppercase text-[#EE8856] mb-6 ">
             Who We Are
           </span>
           <h1 className="reveal-up reveal-delay-1 font-museo font-normal text-white text-[38px] sm:text-[56px] lg:text-[60px] leading-tight font-[MuseoModerno]">
@@ -531,7 +531,7 @@ export default function AboutUsSection() {
             filter:"blur(160px)", opacity:0.2 }} />
 
         <div className="relative z-10 w-full max-w-[1000px] mx-auto px-6 text-center mb-16">
-          <span className="reveal-up inline-block font-nunito font-bold text-[16px] sm:text-[16px] tracking-[0.15em] uppercase text-[#EE8856] mb-6 font-[MuseoModerno]">
+          <span className="reveal-up inline-block font-nunito font-bold text-[16px] sm:text-[16px] tracking-[0.15em] uppercase text-[#EE8856] mb-6 ">
             Our Journey
           </span>
           <h2 className="reveal-up reveal-delay-1 font-museo font-normal text-white text-[34px] sm:text-[48px] lg:text-[52px] leading-tight font-[MuseoModerno]">
@@ -577,7 +577,7 @@ export default function AboutUsSection() {
             opacity:0.25, filter:"blur(160px)" }} />
 
         <div className="relative z-10 w-full max-w-[1000px] mx-auto px-6 text-center mb-16">
-          <span className="reveal-up inline-block font-nunito font-bold text-[16px] sm:text-[18px] tracking-[0.15em] uppercase text-[#EE8856] mb-6 font-[MuseoModerno]">
+          <span className="reveal-up inline-block font-nunito font-bold text-[16px] sm:text-[18px] tracking-[0.15em] uppercase text-[#EE8856] mb-6 ">
             What We Stand For
           </span>
           <h2 className="reveal-up reveal-delay-1 font-museo font-normal text-white text-[30px] sm:text-[44px] lg:text-[48px] leading-tight lg:whitespace-nowrap font-[MuseoModerno]">
@@ -725,7 +725,7 @@ export default function AboutUsSection() {
 
         <div className="relative z-10 w-full max-w-[860px] mx-auto px-6 py-20 text-center">
           <span className="reveal-up block w-10 h-[2px] bg-[#EE8856] mx-auto mb-6" />
-          <span className="reveal-up reveal-delay-1 font-nunito font-bold text-[16px] tracking-[0.15em] uppercase text-[#EE8856] mb-6 block font-[MuseoModerno]">
+          <span className="reveal-up reveal-delay-1 font-nunito font-bold text-[16px] tracking-[0.15em] uppercase text-[#EE8856] mb-6 block ">
             Our Commitment
           </span>
           <h2 className="reveal-up reveal-delay-2 font-museo font-normal text-white text-[36px] sm:text-[52px] leading-tight mb-6 font-[MuseoModerno]">
