@@ -1,5 +1,4 @@
 import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom"; // Assuming standard routing, or use your router's link component
 
 const InnovationIcon = () => (
   <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
@@ -287,7 +286,7 @@ export default function AboutUsSection() {
   return (
     <section className="relative w-full overflow-hidden bg-[linear-gradient(180deg,#020E2B_0%,#1C2589_100%)]">
       {/* Back to Home Button replacing the Navbar component */}
-      <div className="absolute top-6 left-6 z-20">
+      {/* <div className="absolute top-6 left-6 z-20">
         <Link
           to="/"
           className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-white bg-white/10 hover:bg-white/20 border border-white/20 backdrop-blur-md transition-all duration-300 font-nunito text-sm font-semibold shadow-lg hover:scale-105"
@@ -297,7 +296,7 @@ export default function AboutUsSection() {
           </svg>
           Back to Home
         </Link>
-      </div>
+      </div> */}
 
       <style>{`
         @keyframes rotateCW  { from { transform: translate(-50%,-50%) rotate(0deg);   } to { transform: translate(-50%,-50%) rotate(360deg);  } }

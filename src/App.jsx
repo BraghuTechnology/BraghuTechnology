@@ -1,30 +1,28 @@
 // import "./App.css";
 
-// import { Router,ro } from "react-router-dom";
+// // component imported
 
-// import HomeSection from "./components/HomeSection";
-// import TestimonialSlider from "./components/TestimonialSlider";
-// import ExploreSection from "./components/ExploreSection";
+// import Header from "./components/Header";
+// import AboutUs from "./components/AboutUs";
+// import WhyChooseUsSection from "./components/WhyChooseUsSection";
+// import ExploreProjects from "./components/ExploreProjects";
+// import Testimonial from "./components/Testimonial";
+// import OnlineCommunitySection from "./components/OnlineCommunitySection";
+// import ContactSection from "./components/ContactSection";
 
-// import AboutUs from './components/AboutUs'
-
-// import Footer from "./components/Footer"
-
-// // import WebDevCourse from "./pages/WebDevCourse";
+// import Footer from "./components/Footer";
 
 // function App() {
 //   return (
 //     <>
-//        <HomeSection />
-
-//       <ExploreSection />
-//       <TestimonialSlider />
-
+//       <Header />
 //       <AboutUs />
-
-//     <Footer />
-
-//     {/* <WebDevCourse/> */}
+//       <WhyChooseUsSection />
+//       <ExploreProjects />
+//       <Testimonial/>
+//       <OnlineCommunitySection />
+//       <ContactSection/>
+//       <Footer/>
 
 //     </>
 //   );
@@ -33,34 +31,71 @@
 // export default App;
 
 import "./App.css";
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { useEffect } from "react";
+import {
+  BrowserRouter as Router,
+  Routes,
+  Route,
+  useLocation,
+} from "react-router-dom";
 
-import HomeSection from "./components/HomeSection";
-import ExploreSection from "./components/ExploreSection";
+// component deatails
+import Navbar from "./components/Navbar";
+import Home from "./components/Home";
 import AboutUs from "./components/AboutUs";
+import WhyChooseUsSection from "./components/WhyChooseUsSection";
+import ExploreProjects from "./components/ExploreProjects";
 import Testimonial from "./components/Testimonial";
+import OnlineCommunitySection from "./components/OnlineCommunitySection";
+import ContactSection from "./components/ContactSection";
 import Footer from "./components/Footer";
 
+// pages import
+
 import AboutUsSection from "./pages/AboutDetails";
-
-import WebDevCourse from "./pages/WebDevCourse";
-import DataScienceCourse from "./pages/DataScienceCourse";
-import UIUXDesignCourse from "./pages/UiuxDevCourse";
-import AppDevCourse from "./pages/AppDevCourse";
-
-import ContactSection from "./components/ContactSection";
-
 import FaqSection from "./pages/FaqSection";
+import InternshipsSection from "./pages/InternshipSection";
 
-function LandingPage() {
+// Helper component to handle smooth hash scrolling & top resets
+function ScrollToHashElement() {
+  const location = useLocation();
+
+  useEffect(() => {
+    if (location.hash) {
+      const elem = document.getElementById(location.hash.replace("#", ""));
+      if (elem) {
+        elem.scrollIntoView({ behavior: "smooth" });
+      }
+    } else {
+      window.scrollTo(0, 0);
+    }
+  }, [location]);
+
+  return null;
+}
+
+function HomePage() {
   return (
     <>
-      <HomeSection />
-      <AboutUs />
-      <ExploreSection />
-
-      <Testimonial />
-      <ContactSection />
+      <Home />
+      <div id="about">
+        <AboutUs />
+      </div>
+      <div id="why-braghu">
+        <WhyChooseUsSection />
+      </div>
+      <div id="explore">
+        <ExploreProjects />
+      </div>
+      <div id="testimonials">
+        <Testimonial />
+      </div>
+      <div id="online-community">
+        <OnlineCommunitySection />
+      </div>
+      <div id="contactus">
+        <ContactSection />
+      </div>
     </>
   );
 }
@@ -68,20 +103,15 @@ function LandingPage() {
 function App() {
   return (
     <Router>
+      <ScrollToHashElement />
+      <Navbar />
       <Routes>
-        <Route path="/" element={<LandingPage />} />
-        <Route
-          path="/courses/web-development"
-          element={<WebDevCourse />}
-        />{" "}
-        <Route path="/courses/data-science" element={<DataScienceCourse />} />{" "}
-        <Route path="/courses/app-development" element={<AppDevCourse />} />{" "}
-        <Route path="/courses/ui-ux-design" element={<UIUXDesignCourse />} />{" "}
-        <Route path="/faq" element={<FaqSection />} />{" "}
-        <Route path="/about-details" element={<AboutUsSection />} />{" "}
+        <Route path="/" element={<HomePage />} />
+        <Route path="/aboutdetails" element={<AboutUsSection />} />
+        <Route path="/faq" element={<FaqSection />} />
+        <Route path="/internship-programs" element={<InternshipsSection/>} />
 
       </Routes>
-
       <Footer />
     </Router>
   );

@@ -167,7 +167,7 @@ export default function ContactSection() {
           <div className="flex flex-col gap-6 lg:gap-10 w-full max-w-[285px] mx-auto lg:mx-0">
             <ContactItem icon={<MailIcon />} label="Email" value="braghutechnology@gmail.com" />
             <ContactItem icon={<PhoneIcon />} label="Phone" value="+91 9322209360" />
-            <ContactItem icon={<PinIcon />} label="Location" value="Phaltan, Maharashtra, India" />
+            <ContactItem icon={<PinIcon />} label="Location" value="Maharashtra, India" />
           </div>
         </div>
 

@@ -1,130 +1,105 @@
-// export default function Navbar() {
-//   return (
-//     <header className="relative z-10 flex flex-col md:flex-row md:items-center md:justify-between p-6 md:p-10 md:px-16 md:pt-10 max-w-7xl mx-auto w-full">
-//       {/* Logo Section */}
-//       <div className="flex items-center gap-4">
-//         <div className="relative h-16 w-16 flex items-center justify-center">
-//           <img
-//             src="/logo/logo1.png"
-//             alt="B letter"
-//             className="w-[90px] h-[80px] md:w-[110px] md:h-[95px] object-contain drop-shadow-2xl"
-//           />
-//         </div>
-
-//         <div className="flex flex-col justify-center">
-//           <img
-//             src="/logo/logo4.png"
-//             alt="Braghu Logo"
-//             className="w-[180px] h-[30px] md:w-[240px] md:h-[40px] object-contain"
-//           />
-//           <img
-//             src="/logo/logo3.png"
-//             alt="Braghu Sub-bar"
-//             className="w-[175px] h-[7px] md:w-[235px] md:h-[9px] object-contain mt-1"
-//           />
-//         </div>
-//       </div>
-
-//       {/* Navigation Section */}
-//       <div className="flex flex-col items-start md:items-end mt-6 md:mt-0">
-//         <div className="flex items-center gap-2 text-[#D7321F] mb-1.5 md:hidden">
-//           <span className="w-5 h-[1.5px] bg-[#D7321F]"></span>
-//           <span className="text-[15px] font-sans font-normal leading-none capitalize tracking-wide">Menu</span>
-//         </div>
-
-//         <nav
-//           className="flex flex-wrap md:flex-row items-center gap-x-6 md:gap-x-8 text-[15px] md:text-[16px] font-sans font-normal text-gray-300/90 leading-none capitalize"
-//           style={{ fontFamily: "'Work Sans', sans-serif" }}
-//         >
-//           <a href="/#home" className="group relative pb-0.5 hover:text-[#F66353] transition-colors duration-300">
-//             Home
-//             <span className="absolute bottom-0 left-0 h-[1.5px] w-0 bg-[#F66353] transition-all duration-300 ease-out group-hover:w-full" />
-//           </a>
-//           <a href="/#why-braghu" className="group relative pb-0.5 hover:text-[#F66353] transition-colors duration-300 whitespace-nowrap">
-//             Why Braghu
-//             <span className="absolute bottom-0 left-0 h-[1.5px] w-0 bg-[#F66353] transition-all duration-300 ease-out group-hover:w-full" />
-//           </a>
-//           <a href="/#about" className="group relative pb-0.5 hover:text-[#F66353] transition-colors duration-300 whitespace-nowrap">
-//             About Us
-//             <span className="absolute bottom-0 left-0 h-[1.5px] w-0 bg-[#F66353] transition-all duration-300 ease-out group-hover:w-full" />
-//           </a>
-//           <a href="/#explore" className="group relative pb-0.5 hover:text-[#F66353] transition-colors duration-300">
-//             Explore
-//             <span className="absolute bottom-0 left-0 h-[1.5px] w-0 bg-[#F66353] transition-all duration-300 ease-out group-hover:w-full" />
-//           </a>
-//           <a href="/#testimonial" className="group relative pb-0.5 hover:text-[#F66353] transition-colors duration-300">
-//             Testimonials
-//             <span className="absolute bottom-0 left-0 h-[1.5px] w-0 bg-[#F66353] transition-all duration-300 ease-out group-hover:w-full" />
-//           </a>
-//         </nav>
-//       </div>
-//     </header>
-//   );
-// }
-
-
-
+import { useState } from 'react';
+import { Link } from 'react-router-dom';
 
 export default function Navbar() {
+  const [isOpen, setIsOpen] = useState(false);
+
+  const navLinks = [
+    { name: 'Home', to: '/', icon: '/images/home-icon.png' },
+    { name: 'About Us', to: '/#about', icon: '/images/about-icon.png' },
+    { name: 'Why Braghu', to: '/#why-braghu', icon: '/images/why-icon.png' },
+    { name: 'Explore', to: '/#explore', icon: '/images/explore-icon.png' },
+    { name: 'Testimonials', to: '/#testimonials', icon: '/images/testimonials-icon.png' },
+  ];
+
   return (
-    <header className="relative z-10 flex flex-col md:flex-row md:items-center md:justify-between p-6 md:p-10 md:px-16 md:pt-10 max-w-7xl mx-auto w-full">
-      {/* Logo Section */}
-      <div className="flex items-center gap-4">
-        <div className="relative h-16 w-16 flex items-center justify-center">
-          <img
-            src="/logo/logo1.png"
-            alt="B letter"
-            className="w-[90px] h-[80px] md:w-[110px] md:h-[95px] object-contain drop-shadow-2xl"
-          />
-        </div>
+    <nav className="absolute top-0 left-0 w-full z-50 bg-transparent  font-['Work_Sans']">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex items-center justify-between h-24">
+          
+          {/* Logo & Brand Section */}
+          <div className="flex items-center space-x-3">
+            <div className="h-10 sm:h-11 flex items-center shrink-0">
+              <img 
+                src="/logo/logo1.png" 
+                alt="Braghu Logo" 
+                className="h-full w-auto object-contain" 
+              />
+            </div>
+            
+            <div className="flex flex-col justify-center space-y-1.5">
+              <div className="h-7 sm:h-8 flex items-center">
+                <img 
+                  src="/logo/logo2.png" 
+                  alt="BRAGHU" 
+                  className="h-full w-auto object-contain" 
+                />
+              </div>
+              <div className="h-2.5 sm:h-3 flex items-center">
+                <img 
+                  src="/logo/logo3.png" 
+                  alt="Innovative Technology Solutions" 
+                  className="h-full w-auto object-contain opacity-95" 
+                />
+              </div>
+            </div>
+          </div>
 
-        <div className="flex flex-col justify-center">
-          <img
-            src="/logo/logo4.png"
-            alt="Braghu Logo"
-            className="w-[180px] h-[30px] md:w-[240px] md:h-[40px] object-contain"
-          />
-          <img
-            src="/logo/logo3.png"
-            alt="Braghu Sub-bar"
-            className="w-[175px] h-[7px] md:w-[235px] md:h-[9px] object-contain mt-1"
-          />
+          {/* Desktop Navigation Links */}
+          <div className="hidden md:flex items-center space-x-6 lg:space-x-8">
+            {navLinks.map((link) => (
+              <Link
+                key={link.name}
+                to={link.to}
+                className="relative flex items-center space-x-2 text-white hover:text-orange-400 font-medium text-sm py-2 transition-colors duration-200 group drop-shadow-md"
+              >
+                <img 
+                  src={link.icon} 
+                  alt="" 
+                  className="w-4 h-4 object-contain opacity-90 group-hover:opacity-100 transition-opacity" 
+                />
+                <span>{link.name}</span>
+                
+                {/* Animated Bottom Line */}
+                <span className="absolute bottom-0 left-0 w-0 h-[2px] bg-gradient-to-r from-orange-400 to-[#6150CF] transition-all duration-300 ease-out group-hover:w-full" />
+              </Link>
+            ))}
+          </div>
+
+          {/* Mobile Hamburger Button */}
+          <div className="md:hidden flex items-center">
+            <button
+              onClick={() => setIsOpen(!isOpen)}
+              className="text-white hover:text-orange-400 focus:outline-none p-2 rounded-lg bg-black/30 border border-white/10 backdrop-blur-md"
+              aria-label="Toggle navigation menu"
+            >
+              <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                {isOpen ? (
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+                ) : (
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
+                )}
+              </svg>
+            </button>
+          </div>
         </div>
       </div>
 
-      {/* Navigation Section */}
-      <div className="flex flex-col items-start md:items-end mt-6 md:mt-0">
-        <div className="flex items-center gap-2 text-[#D7321F] mb-1.5 md:hidden">
-          <span className="w-5 h-[1.5px] bg-[#D7321F]"></span>
-          <span className="text-[15px] font-sans font-normal leading-none capitalize tracking-wide">Menu</span>
+      {/* Mobile Menu Dropdown */}
+      {isOpen && (
+        <div className="md:hidden bg-[#0c0d1b]/95 border-b border-white/10 px-6 pt-4 pb-6 space-y-3 shadow-2xl backdrop-blur-md">
+          {navLinks.map((link) => (
+            <Link
+              key={link.name}
+              to={link.to}
+              onClick={() => setIsOpen(false)}
+              className="block px-3 py-2.5 rounded-lg text-base font-medium text-white hover:text-orange-400 hover:bg-white/5 transition-colors"
+            >
+              <span>{link.name}</span>
+            </Link>
+          ))}
         </div>
-
-        <nav
-          className="flex flex-wrap md:flex-row items-center gap-x-6 md:gap-x-8 text-[15px] md:text-[16px] font-sans font-normal text-gray-300/90 leading-none capitalize"
-          style={{ fontFamily: "'Work Sans', sans-serif" }}
-        >
-          <a href="/" className="group relative pb-0.5 hover:text-[#F66353] transition-colors duration-300">
-            Home
-            <span className="absolute bottom-0 left-0 h-[1.5px] w-0 bg-[#F66353] transition-all duration-300 ease-out group-hover:w-full" />
-          </a>
-          <a href="/#why-braghu" className="group relative pb-0.5 hover:text-[#F66353] transition-colors duration-300 whitespace-nowrap">
-            Why Braghu
-            <span className="absolute bottom-0 left-0 h-[1.5px] w-0 bg-[#F66353] transition-all duration-300 ease-out group-hover:w-full" />
-          </a>
-          <a href="/#about" className="group relative pb-0.5 hover:text-[#F66353] transition-colors duration-300 whitespace-nowrap">
-            About Us
-            <span className="absolute bottom-0 left-0 h-[1.5px] w-0 bg-[#F66353] transition-all duration-300 ease-out group-hover:w-full" />
-          </a>
-          <a href="/#explore" className="group relative pb-0.5 hover:text-[#F66353] transition-colors duration-300">
-            Explore
-            <span className="absolute bottom-0 left-0 h-[1.5px] w-0 bg-[#F66353] transition-all duration-300 ease-out group-hover:w-full" />
-          </a>
-          <a href="/#testimonial" className="group relative pb-0.5 hover:text-[#F66353] transition-colors duration-300">
-            Testimonials
-            <span className="absolute bottom-0 left-0 h-[1.5px] w-0 bg-[#F66353] transition-all duration-300 ease-out group-hover:w-full" />
-          </a>
-        </nav>
-      </div>
-    </header>
+      )}
+    </nav>
   );
 }
