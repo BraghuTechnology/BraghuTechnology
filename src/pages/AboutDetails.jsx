@@ -467,13 +467,13 @@ export default function AboutUsSection() {
         <RingCluster side="right" />
 
         <div className="relative z-10 w-full max-w-[860px] mx-auto px-6 pt-24 pb-16 text-center">
-          <span className="reveal-up inline-block font-nunito font-bold text-[16px] sm:text-[16px] tracking-[0.15em] uppercase text-[#EE8856] mb-6">
+          <span className="reveal-up inline-block font-nunito font-bold text-[16px] sm:text-[16px] tracking-[0.15em] uppercase text-[#EE8856] mb-6 font-[MuseoModerno]">
             Who We Are
           </span>
-          <h1 className="reveal-up reveal-delay-1 font-museo font-normal text-white text-[38px] sm:text-[56px] lg:text-[60px] leading-tight">
+          <h1 className="reveal-up reveal-delay-1 font-museo font-normal text-white text-[38px] sm:text-[56px] lg:text-[60px] leading-tight font-[MuseoModerno]">
             No Classroom. No Lectures.
             <br />
-            <span className="text-[#EE8856] hero-text-glow">Just Work That Gets You Hired.</span>
+            <span className="text-[#EE8856] hero-text-glow font-[MuseoModerno]">Just Work That Gets You Hired.</span>
           </h1>
           <p className="reveal-up reveal-delay-2 font-nunito text-white/80 text-[16px] sm:text-[18px] mt-8 leading-relaxed max-w-[680px] mx-auto balance-text">
             Braghu Technology was built by someone who saw the same problem everywhere
@@ -531,10 +531,10 @@ export default function AboutUsSection() {
             filter:"blur(160px)", opacity:0.2 }} />
 
         <div className="relative z-10 w-full max-w-[1000px] mx-auto px-6 text-center mb-16">
-          <span className="reveal-up inline-block font-nunito font-bold text-[16px] sm:text-[16px] tracking-[0.15em] uppercase text-[#EE8856] mb-6">
+          <span className="reveal-up inline-block font-nunito font-bold text-[16px] sm:text-[16px] tracking-[0.15em] uppercase text-[#EE8856] mb-6 font-[MuseoModerno]">
             Our Journey
           </span>
-          <h2 className="reveal-up reveal-delay-1 font-museo font-normal text-white text-[34px] sm:text-[48px] lg:text-[52px] leading-tight">
+          <h2 className="reveal-up reveal-delay-1 font-museo font-normal text-white text-[34px] sm:text-[48px] lg:text-[52px] leading-tight font-[MuseoModerno]">
             One Idea. A Growing Community.
           </h2>
           <p className="reveal-up reveal-delay-2 font-nunito text-white/65 text-[15px] sm:text-[17px] mt-5 max-w-[560px] mx-auto balance-text">
@@ -577,10 +577,10 @@ export default function AboutUsSection() {
             opacity:0.25, filter:"blur(160px)" }} />
 
         <div className="relative z-10 w-full max-w-[1000px] mx-auto px-6 text-center mb-16">
-          <span className="reveal-up inline-block font-nunito font-bold text-[16px] sm:text-[18px] tracking-[0.15em] uppercase text-[#EE8856] mb-6">
+          <span className="reveal-up inline-block font-nunito font-bold text-[16px] sm:text-[18px] tracking-[0.15em] uppercase text-[#EE8856] mb-6 font-[MuseoModerno]">
             What We Stand For
           </span>
-          <h2 className="reveal-up reveal-delay-1 font-museo font-normal text-white text-[30px] sm:text-[44px] lg:text-[48px] leading-tight lg:whitespace-nowrap">
+          <h2 className="reveal-up reveal-delay-1 font-museo font-normal text-white text-[30px] sm:text-[44px] lg:text-[48px] leading-tight lg:whitespace-nowrap font-[MuseoModerno]">
             Six Principles We Don't Compromise On
           </h2>
           <p className="reveal-up reveal-delay-2 font-nunito text-white/65 text-[15px] sm:text-[17px] mt-5 max-w-[580px] mx-auto balance-text">
@@ -617,7 +617,7 @@ export default function AboutUsSection() {
       ═══════════════════════════════════════════ */}
       <div className="relative w-full py-28 overflow-hidden">
         <div className="relative z-10 w-full max-w-[1000px] mx-auto px-6 text-center mb-16">
-          <h2 className="reveal-up font-museo font-normal text-white text-[36px] sm:text-[52px] leading-tight">
+          <h2 className="reveal-up font-museo font-normal text-white text-[36px] sm:text-[52px] leading-tight font-[MuseoModerno]">
             Why Braghu Is Not Like
             <br />
             <span className="text-[#EE8856] hero-text-glow">Any Other Platform You've Tried</span>
@@ -641,7 +641,7 @@ export default function AboutUsSection() {
               }}>
               <WhoIcon />
             </div>
-            <h4 className="font-nunito font-bold text-white text-[19px] mb-3">Who Joins Braghu?</h4>
+            <h4 className="font-nunito font-bold text-white text-[19px] mb-3 font-[MuseoModerno]">Who Joins Braghu?</h4>
             <p className="font-nunito text-white/75 text-[14px] leading-relaxed">
               Students who are done watching tutorials that go nowhere. Final-year engineers
               who want something real on their resume before placements. Career switchers who
@@ -725,13 +725,13 @@ export default function AboutUsSection() {
 
         <div className="relative z-10 w-full max-w-[860px] mx-auto px-6 py-20 text-center">
           <span className="reveal-up block w-10 h-[2px] bg-[#EE8856] mx-auto mb-6" />
-          <span className="reveal-up reveal-delay-1 font-nunito font-bold text-[16px] tracking-[0.15em] uppercase text-[#EE8856] mb-6 block">
+          <span className="reveal-up reveal-delay-1 font-nunito font-bold text-[16px] tracking-[0.15em] uppercase text-[#EE8856] mb-6 block font-[MuseoModerno]">
             Our Commitment
           </span>
-          <h2 className="reveal-up reveal-delay-2 font-museo font-normal text-white text-[36px] sm:text-[52px] leading-tight mb-6">
+          <h2 className="reveal-up reveal-delay-2 font-museo font-normal text-white text-[36px] sm:text-[52px] leading-tight mb-6 font-[MuseoModerno]">
             We're Not Building a Platform.
             <br />
-            <span className="text-[#EE8856] hero-text-glow">We're Building Careers.</span>
+            <span className="text-[#EE8856] hero-text-glow font-[MuseoModerno]">We're Building Careers.</span>
           </h2>
           <p className="reveal-up reveal-delay-3 font-nunito text-white/75 text-[16px] sm:text-[18px] leading-relaxed max-w-[620px] mx-auto mb-8 balance-text">
             Every program we run, every track we design, and every mentor we bring in

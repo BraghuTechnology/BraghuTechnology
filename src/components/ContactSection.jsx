@@ -156,7 +156,7 @@ export default function ContactSection() {
         {/* Left column - fixed 342px on desktop, fluid on mobile */}
         <div className="w-full max-w-[420px] lg:w-[420px] flex flex-col gap-10">
           <div className="relative lg:top-[-80px] lg:left-[10px]">
-            <h2 className="font-museo font-normal text-white text-[36px] sm:text-[48px] lg:text-[64px] leading-tight lg:leading-none lg:whitespace-nowrap text-center lg:text-left">
+            <h2 className="font-museo font-normal text-white text-[36px] sm:text-[48px] lg:text-[64px] leading-tight lg:leading-none lg:whitespace-nowrap text-center lg:text-left font-[MuseoModerno]">
               GET IN TOUCH
             </h2>
             <p className="font-nunito text-white/70 text-[15px] sm:text-[17px] lg:text-[19px] mt-3 text-center lg:text-left">

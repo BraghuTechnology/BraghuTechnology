@@ -208,26 +208,26 @@ export default function FaqSection() {
       <div className="relative z-10 w-full max-w-[1200px] mx-auto px-4 sm:px-6">
         
         {/* Back Button Navigation */}
-        <div className="mb-8">
+        {/* <div className="mb-8"> */}
           {/* Replace with <Link to="/"> if using React Router */}
-          <a
+          {/* <a
             href="/"
             className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-[rgba(171,171,171,0.3)] bg-white/[0.05] text-white/80 hover:text-white hover:bg-white/[0.1] hover:border-[#EE8856] transition-all duration-300 font-nunito text-[14px]"
           >
             <BackArrowIcon />
             <span>Back to Home</span>
           </a>
-        </div>
+        </div> */}
 
         {/* Header */}
         <div className="text-center mb-10 sm:mb-14">
-          <span className="inline-block font-nunito font-semibold text-[13px] sm:text-[16px] tracking-[0.15em] uppercase text-[#EE8856] mb-3 sm:mb-4">
+          <span className="inline-block font-nunito font-semibold text-[13px] sm:text-[16px] tracking-[0.15em] uppercase text-[#EE8856] mb-3 sm:mb-4 font-[MuseoModerno]">
             Got questions?
           </span>
-          <h2 className="font-museo font-normal text-white text-[26px] sm:text-[40px] lg:text-[56px] leading-tight">
+          <h2 className="font-museo font-normal text-white text-[26px] sm:text-[40px] lg:text-[56px] leading-tight font-[MuseoModerno]">
             Frequently Asked Questions
           </h2>
-          <p className="font-nunito text-white/70 text-[14px] sm:text-[17px] mt-2 sm:mt-3 px-2">
+          <p className="font-nunito text-white/70 text-[14px] sm:text-[17px] mt-2 sm:mt-3 px-2 font-[MuseoModerno]">
             The answers our community asks for most.
           </p>
         </div>
