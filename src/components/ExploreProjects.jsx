@@ -1,3 +1,4 @@
+
 export default function ExploreProjects() {
   // Company projects data with added imageUrl field
   const projects = [
@@ -61,16 +62,16 @@ export default function ExploreProjects() {
         </p>
       </div>
 
-      {/* Projects Grid */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 mb-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+      {/* Projects Grid - 2 columns inside a narrower container */}
+      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 mb-16">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
           {projects.map((project, index) => (
             <div
               key={index}
-              className={`rounded-3xl bg-gradient-to-br ${project.bgGradient} backdrop-blur-xl border border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.3)] flex flex-col justify-between overflow-hidden transition-all duration-300 hover:border-orange-400/50 hover:scale-[1.01] group`}
+              className={`rounded-2xl bg-gradient-to-br ${project.bgGradient} backdrop-blur-xl border border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.3)] flex flex-col justify-between overflow-hidden transition-all duration-300 hover:border-orange-400/50 hover:scale-[1.01] group`}
             >
-              {/* Project Image Container */}
-              <div className="relative w-full h-56 sm:h-64 overflow-hidden border-b border-white/10 bg-gray-900">
+              {/* Project Image Container - Reduced height */}
+              <div className="relative w-full h-36 sm:h-44 overflow-hidden border-b border-white/10 bg-gray-900">
                 <img
                   src={project.imageUrl}
                   alt={project.title}
@@ -79,22 +80,22 @@ export default function ExploreProjects() {
                 <div className="absolute inset-0 bg-gradient-to-t from-[#030712]/80 via-transparent to-transparent opacity-60" />
               </div>
 
-              {/* Card Content */}
-              <div className="p-8 flex flex-col flex-grow justify-between">
+              {/* Card Content - Compact padding and typography */}
+              <div className="p-4 sm:p-5 flex flex-col flex-grow justify-between">
                 <div>
-                  <h3 className="text-2xl font-bold tracking-tight text-white mb-3 font-['Work_Sans',sans-serif]">
+                  <h3 className="text-lg font-bold tracking-tight text-white mb-2 font-['Work_Sans',sans-serif]">
                     {project.title}
                   </h3>
-                  <p className="text-gray-300 text-sm sm:text-base leading-relaxed mb-6 opacity-90">
+                  <p className="text-gray-300 text-xs sm:text-sm leading-relaxed mb-4 opacity-90 line-clamp-3">
                     {project.description}
                   </p>
                   
                   {/* Tech Stack Tags */}
-                  <div className="flex flex-wrap gap-2 mb-8">
+                  <div className="flex flex-wrap gap-1.5 mb-4">
                     {project.tags.map((tag, tagIndex) => (
                       <span
                         key={tagIndex}
-                        className="px-3 py-1 rounded-full bg-gray-900/60 border border-white/10 text-xs font-medium text-gray-300"
+                        className="px-2.5 py-0.5 rounded-full bg-gray-900/60 border border-white/15 text-[11px] font-medium text-gray-300"
                       >
                         {tag}
                       </span>
@@ -107,11 +108,11 @@ export default function ExploreProjects() {
                     href={project.liveDemoUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 border border-white/20 text-white font-semibold text-sm transition-all duration-300 group-hover:border-orange-400/50 group-hover:bg-orange-500/20 space-x-2"
+                    className="inline-flex items-center justify-center px-3.5 py-2 rounded-xl bg-white/15 hover:bg-white/25 border border-white/20 text-white font-semibold text-xs transition-all duration-300 group-hover:border-orange-400/50 group-hover:bg-orange-500/20 space-x-1.5"
                   >
                     <span>Live Demo</span>
                     <svg
-                      className="w-4 h-4 text-orange-400 group-hover:translate-x-0.5 transition-transform"
+                      className="w-3.5 h-3.5 text-orange-400 group-hover:translate-x-0.5 transition-transform"
                       fill="none"
                       stroke="currentColor"
                       viewBox="0 0 24 24"
@@ -144,6 +145,7 @@ export default function ExploreProjects() {
               >
                 <path
                   strokeLinecap="round"
+                  strokeLinejoin="round"
                   strokeLinejoin="round"
                   strokeWidth="2"
                   d="M13 10V3L4 14h7v7l9-11h-7z"
