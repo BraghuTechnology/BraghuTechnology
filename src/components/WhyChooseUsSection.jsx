@@ -54,7 +54,7 @@ export default function WhyChooseUsSection() {
 
   return (
     <section className="py-24 bg-[url('/why-choose/why-choose.png')] bg-cover bg-center text-white relative overflow-hidden font-['Work_Sans']" id="why-braghu">
-      
+
       {/* Lighter background overlay */}
       <div className="absolute inset-0 bg-[#030712]/40 pointer-events-none" />
 
