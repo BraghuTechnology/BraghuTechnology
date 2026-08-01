@@ -177,7 +177,7 @@ export default function ExploreProjects() {
   title: "Real Estate Property Marketplace",
   description:
     "A feature-rich property listing and management platform offering advanced neighborhood search filters, mortgage calculation tools, and direct agent communication for homebuyers and realtors.",
-  tags: ["React", "Node.js", "Tailwind CSS", "PostgreSQL"],
+  tags: ["React", "Node.js", "Tailwind CSS", "MongoDB"],
   liveDemoUrl: "https://nirmaldevelopers.netlify.app/",
   imageUrl: "/projects/nirmal.jpg",
   bgGradient: "from-blue-600/20 to-indigo-900/40",
@@ -186,7 +186,7 @@ export default function ExploreProjects() {
   title: "Architectural Aluminium & Glass Solutions",
   description:
     "A specialized industrial showcase platform featuring custom facade engineering, structural glazing catalogues, sliding door systems, and automated quotation tools for commercial and residential contractors.",
-  tags: ["Next.js", "TypeScript", "Tailwind CSS", "Prisma"],
+  tags: ["React", "Node.js", "Tailwind CSS", "MongoDB"],
   liveDemoUrl: "https://nandaaluminium.netlify.app/",
   imageUrl: "/projects/nanda.jpg",
   bgGradient: "from-cyan-600/20 to-slate-900/40",
@@ -195,18 +195,18 @@ export default function ExploreProjects() {
   title: "Architectural Aluminium & Glass Solutions",
   description:
     "A specialized industrial showcase platform featuring custom facade engineering, structural glazing catalogues, sliding door systems, and automated quotation tools for commercial and residential contractors.",
-  tags: ["Next.js", "TypeScript", "Tailwind CSS", "Prisma"],
+  tags: [ "JavaScript", "CSS3", "HTML5"],
   liveDemoUrl: "https://vrenterprises-official.netlify.app/",
   imageUrl: "/projects/vr.png",
   bgGradient: "from-cyan-600/20 to-slate-900/40",
 },
     {
-  title: "Professional Audio Engineering & Studio Suite",
+  title: "Modern Ergonomic Furniture & Living Suite",
   description:
-    "A comprehensive high-fidelity audio production platform offering multi-track mixing tools, acoustic room calibration, and cloud-based sound library management for musicians and sound engineers.",
-  tags: ["Vue.js", "Python", "FastAPI", "Docker"],
-  liveDemoUrl: "#",
-  imageUrl: "/projects/shanti.jpg",
+    "A curated digital storefront and interior design showcase offering customizable modular seating, ergonomic office setups, and sustainable wooden decor collections for modern homes and corporate spaces.",
+  tags: [ "JavaScript", "CSS3", "HTML5"],
+  liveDemoUrl: "https://gs-homeliness.onrender.com/",
+  imageUrl: "/projects/homeliness.jpg",
   bgGradient: "from-amber-600/20 to-stone-900/40",
 }
   ];
