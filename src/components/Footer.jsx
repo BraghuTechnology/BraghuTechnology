@@ -286,7 +286,7 @@ export default function Footer() {
             </li>
             <li>
               <a
-                href="#contactus"
+                href="/#contactus"
                 className="text-gray-400 hover:text-white transition-colors"
               >
                 Contact Us
