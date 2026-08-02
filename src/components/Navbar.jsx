@@ -54,7 +54,7 @@ export default function Navbar() {
                 Home
                 <span className="absolute bottom-0 left-3 w-0 h-[2px] bg-orange-400 transition-all duration-300 group-hover:w-[calc(100%-24px)]"></span>
               </Link>
-                <Link
+              <Link
                 to="/#about"
                 className="group relative w-fit px-3 py-1 text-gray-200 hover:text-orange-400 transition-colors no-underline font-['Work_Sans'] font-light"
               >
@@ -75,11 +75,11 @@ export default function Navbar() {
                 Explore
                 <span className="absolute bottom-0 left-3 w-0 h-[2px] bg-orange-400 transition-all duration-300 group-hover:w-[calc(100%-24px)]"></span>
               </Link>
-<Link
+              <Link
                 to="/#testimonials"
                 className="group relative w-fit px-3 py-1 text-gray-200 hover:text-orange-400 transition-colors no-underline font-['Work_Sans'] font-light"
               >
-              Testimonials
+                Testimonials
                 <span className="absolute bottom-0 left-3 w-0 h-[2px] bg-orange-400 transition-all duration-300 group-hover:w-[calc(100%-24px)]"></span>
               </Link>
               <Link
@@ -89,9 +89,6 @@ export default function Navbar() {
                 Contact Us
                 <span className="absolute bottom-0 left-3 w-0 h-[2px] bg-orange-400 transition-all duration-300 group-hover:w-[calc(100%-24px)]"></span>
               </Link>
-            
-
-              
             </div>
           </div>
 
@@ -99,14 +96,11 @@ export default function Navbar() {
           <div className="lg:hidden flex items-center">
             <button
               onClick={() => setIsOpen(true)}
-              className="text-white hover:text-orange-400 focus:outline-none p-2 rounded-lg bg-black/30 border border-white/10 backdrop-blur-md flex flex-col items-end space-y-1"
+              className="text-white hover:text-orange-400 focus:outline-none flex items-center"
               aria-label="Open navigation menu"
             >
-              <span className="text-xs text-orange-400 font-medium flex items-center gap-1 font-['Work_Sans']">
-                <span className="w-2.5 h-[2px] bg-orange-400"></span> Menu
-              </span>
               <svg
-                className="h-5 w-5"
+                className="h-9 w-9"
                 fill="none"
                 viewBox="0 0 24 24"
                 stroke="currentColor"
@@ -183,16 +177,15 @@ export default function Navbar() {
                 Home
                 <span className="absolute bottom-1 left-3 w-0 h-[2px] bg-orange-400 transition-all duration-300 group-hover:w-[calc(100%-24px)]"></span>
               </Link>
-
-               <Link
+              <Link
                 to="/#about"
                 onClick={() => setIsOpen(false)}
                 className="group relative w-fit px-3 py-2.5 rounded-lg text-base font-medium text-gray-200 hover:text-orange-400 transition-colors font-['Work_Sans']"
               >
-               About Us
+                About Us
                 <span className="absolute bottom-1 left-3 w-0 h-[2px] bg-orange-400 transition-all duration-300 group-hover:w-[calc(100%-24px)]"></span>
               </Link>
-               <Link
+              <Link
                 to="/#why-braghu"
                 onClick={() => setIsOpen(false)}
                 className="group relative w-fit px-3 py-2.5 rounded-lg text-base font-medium text-gray-200 hover:text-orange-400 transition-colors font-['Work_Sans']"
@@ -200,7 +193,6 @@ export default function Navbar() {
                 Why Braghu
                 <span className="absolute bottom-1 left-3 w-0 h-[2px] bg-orange-400 transition-all duration-300 group-hover:w-[calc(100%-24px)]"></span>
               </Link>
-
               <Link
                 to="/#explore"
                 onClick={() => setIsOpen(false)}
@@ -209,11 +201,7 @@ export default function Navbar() {
                 Explore
                 <span className="absolute bottom-1 left-3 w-0 h-[2px] bg-orange-400 transition-all duration-300 group-hover:w-[calc(100%-24px)]"></span>
               </Link>
-
-             
-
-             
-               <Link
+              <Link
                 to="/#testimonials"
                 onClick={() => setIsOpen(false)}
                 className="group relative w-fit px-3 py-2.5 rounded-lg text-base font-medium text-gray-200 hover:text-orange-400 transition-colors font-['Work_Sans']"
@@ -221,12 +209,12 @@ export default function Navbar() {
                 Testimonials
                 <span className="absolute bottom-1 left-3 w-0 h-[2px] bg-orange-400 transition-all duration-300 group-hover:w-[calc(100%-24px)]"></span>
               </Link>
-               <Link
+              <Link
                 to="/#contactus"
                 onClick={() => setIsOpen(false)}
                 className="group relative w-fit px-3 py-2.5 rounded-lg text-base font-medium text-gray-200 hover:text-orange-400 transition-colors font-['Work_Sans']"
               >
-               Contact Us
+                Contact Us
                 <span className="absolute bottom-1 left-3 w-0 h-[2px] bg-orange-400 transition-all duration-300 group-hover:w-[calc(100%-24px)]"></span>
               </Link>
             </div>

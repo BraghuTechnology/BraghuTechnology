@@ -748,7 +748,7 @@ export default function ExploreDetails() {
 
       <section
         id="explore"
-        className="relative min-h-screen text-white pt-63 md:pt-63 pb-16 px-4 md:px-6 flex flex-col justify-between bg-cover bg-[center_bottom] bg-no-repeat overflow-hidden"
+        className="relative min-h-screen text-white pt-35 md:pt-63 pb-16 px-4 md:px-6 flex flex-col justify-between bg-cover bg-[center_bottom] bg-no-repeat overflow-hidden"
         style={{
           backgroundColor: "#020215",
         }}
