@@ -317,7 +317,7 @@ export default function ContactSection() {
   };
 
   return (
-    <section className="relative w-full min-h-[800px] lg:h-[800px] overflow-hidden bg-[linear-gradient(180deg,#020E2B_0%,#1C2589_100%)] py-16 lg:py-0">
+    <section className="relative w-full min-h-[800px] lg:h-[800px] overflow-hidden bg-[linear-gradient(180deg,#020E2B_0%,#1C2589_100%)] py-16 lg:py-0" id="contactus">
 {/* Blob 1 - orange/red glow, bottom-right */}
       <div
         className="absolute pointer-events-none w-[480px] h-[900px] -right-28 -bottom-40 lg:w-[705px] lg:h-[817px] lg:right-[-150px] lg:bottom-[-250px]"
