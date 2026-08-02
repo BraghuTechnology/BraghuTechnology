@@ -13,7 +13,7 @@ export default function Navbar() {
             to="/"
             className="flex items-center space-x-2 sm:space-x-3 no-underline shrink-0"
           >
-            <div className="h-7 sm:h-10 flex items-center shrink-0">
+            <div className="h-12 md:h-15 sm:h-10 flex items-center shrink-0">
               <img
                 src="/logo/logo1.png"
                 alt="Braghu Logo"
@@ -29,7 +29,7 @@ export default function Navbar() {
                   className="h-full w-auto object-contain"
                 />
               </div>
-              <div className="h-2 sm:h-2.5 flex items-center">
+              <div className="h-2 sm:h-2.5 flex mt-3 items-center">
                 <img
                   src="/logo/logo3.png"
                   alt="Innovative Technology Solutions"
@@ -40,7 +40,7 @@ export default function Navbar() {
           </Link>
 
           {/* Desktop Vertical Right-Aligned Menu */}
-          <div className="hidden lg:flex flex-col items-end space-y-1 text-right mt-24">
+          <div className="hidden lg:flex flex-col items-end space-y-1 text-right mt-38">
             <div className="flex items-center space-x-2 px-3 pb-1 text-orange-400 font-medium text-sm">
               <span className="w-6 h-[2px] bg-orange-400 inline-block"></span>
               <span className="font-['Work_Sans'] text-lg font-light">Menu</span>
