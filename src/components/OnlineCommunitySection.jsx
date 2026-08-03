@@ -65,10 +65,10 @@ export default function OnlineCommunitySection() {
     { name: "Microsoft", logoText: "nirmal", image: "/slider/nirmal.png" },
     { name: "Spotify", logoText: "Spotify", image: "/slider/shanti.png" },
     { name: "Spotify", logoText: "Spotify", image: "/slider/patil.png" },
-    { name: "Spotify", logoText: "Spotify", image: "/slider/novel.png" },
+    { name: "Spotify", logoText: "Spotify", image: "/slider/novel.jpeg" },
     { name: "Spotify", logoText: "Spotify", image: "/slider/sjr.png" },
     { name: "Spotify", logoText: "Spotify", image: "/slider/billflow.png" },
-    { name: "Spotify", logoText: "Spotify", image: "/slider/dnshoppy.png" },
+    { name: "Spotify", logoText: "Spotify", image: "/slider/dnshoppy.jpeg" },
   ];
 
   const duplicatedCommunities = [

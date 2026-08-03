@@ -11,9 +11,9 @@ export default function Home() {
         <div className="max-w-7xl mx-auto w-full flex flex-col items-center text-center">
           
           {/* Heading with Centered Shorter Lines */}
-          <h1 className="text-xl xs:text-2xl sm:text-5xl lg:text-[85px] leading-[1.2] tracking-normal uppercase mb-6 sm:mb-8 drop-shadow-sm font-['Nunito'] w-full">
+          <h1 className="text-2xl xs:text-2xl sm:text-5xl lg:text-[85px] leading-[1.2] tracking-normal uppercase mb-6 sm:mb-8 drop-shadow-sm font-['Nunito'] font-light w-full ">
             {/* Step 1: Left Aligned */}
-            <span className="block text-white text-left font-['Nunito']">
+            <span className="block text-white text-left font-['Nunito'] font-light">
               <span className="inline-block relative pb-1 sm:pb-2">
                 BUILD PROJECTS
                 <span className="absolute bottom-0 left-1/2 -translate-x-1/2 w-1/3 sm:w-1/4 h-[2px] sm:h-1 bg-white rounded-full" />
@@ -21,7 +21,7 @@ export default function Home() {
             </span>
 
             {/* Step 2: Center Aligned */}
-            <span className="block text-white text-center my-2 sm:my-3 font-['Nunito']">
+            <span className="block text-white text-center my-2 sm:my-3  font-['Nunito'] font-light">
               <span className="inline-block relative pb-1 sm:pb-2">
                 PROVE SKILLS
                 <span className="absolute bottom-0 left-1/2 -translate-x-1/2 w-1/3 sm:w-1/4 h-[2px] sm:h-1 bg-white rounded-full" />
@@ -29,7 +29,7 @@ export default function Home() {
             </span>
 
             {/* Step 3: Right Aligned */}
-            <span className="block text-white text-right font-['Nunito']">
+            <span className="block text-white text-right font-['Nunito'] font-light">
               <span className="inline-block relative pb-1 sm:pb-2">
                 GET CERTIFIED
                 <span className="absolute bottom-0 left-1/2 -translate-x-1/2 w-1/3 sm:w-1/4 h-[2px] sm:h-1 bg-white rounded-full" />
@@ -38,7 +38,7 @@ export default function Home() {
           </h1>
 
           {/* Description Paragraph with Proper Spacing */}
-          <p className="max-w-2xl text-gray-200 text-xs sm:text-base lg:text-lg font-normal leading-relaxed mb-8 sm:mb-12 opacity-90 drop-shadow mx-auto px-2 mt-15">
+          <p className="max-w-2xl text-gray-200 text-md text-justify sm:text-base lg:text-lg font-normal leading-relaxed mb-8 sm:mb-12 opacity-90 drop-shadow mx-auto px-2 mt-15">
             Braghu offers self-paced internships built around practical projects, structured assessments, and verifiable certifications, designed for independent learners.
           </p>
 
@@ -66,3 +66,8 @@ export default function Home() {
     </div>
   );
 }
+
+
+
+
+
