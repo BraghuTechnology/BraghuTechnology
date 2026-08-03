@@ -1,5 +1,5 @@
+
 export default function OnlineCommunitySection() {
-  // Community cards data updated with braghu_technology across all blocks
   const communities = [
     {
       name: "Facebook community",
@@ -59,15 +59,18 @@ export default function OnlineCommunitySection() {
     },
   ];
 
-  // Companies partner logos/names data with image key added
   const companies = [
     { name: "Meta", logoText: "VR", image: "/slider/vr.png" },
     { name: "Google", logoText: "nanda", image: "/slider/nanda.png" },
     { name: "Microsoft", logoText: "nirmal", image: "/slider/nirmal.png" },
     { name: "Spotify", logoText: "Spotify", image: "/slider/shanti.png" },
+    { name: "Spotify", logoText: "Spotify", image: "/slider/patil.png" },
+    { name: "Spotify", logoText: "Spotify", image: "/slider/novel.png" },
+    { name: "Spotify", logoText: "Spotify", image: "/slider/sjr.png" },
+    { name: "Spotify", logoText: "Spotify", image: "/slider/billflow.png" },
+    { name: "Spotify", logoText: "Spotify", image: "/slider/dnshoppy.png" },
   ];
 
-  // Duplicate arrays for seamless infinite scrolling
   const duplicatedCommunities = [
     ...communities,
     ...communities,
@@ -77,12 +80,10 @@ export default function OnlineCommunitySection() {
 
   return (
     <section className="py-20 bg-[url('/slider/slider.png')] bg-cover bg-center text-white relative overflow-hidden font-['Work_Sans']">
-      {/* Dark overlay for rich contrast */}
       <div className="absolute inset-0 bg-[#030712]/65 pointer-events-none" />
 
-      {/* --- First Slider: Online Community --- */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 mb-12 text-center  ">
-        <h2 className="text-3xl sm:text-5xl  tracking-tight mb-4 font-[MuseoModerno]">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 mb-12 text-center">
+        <h2 className="text-3xl sm:text-5xl tracking-tight mb-4 font-[MuseoModerno]">
           Our Growing Online{" "}
           <span className="bg-gradient-to-r from-orange-400 via-rose-500 to-[#6150CF] bg-clip-text text-transparent">
             Community
@@ -90,20 +91,17 @@ export default function OnlineCommunitySection() {
         </h2>
         <p className="max-w-2xl mx-auto text-gray-300 text-base sm:text-lg font-normal leading-relaxed opacity-90">
           Connect with a community of individuals who share your vision,
-          unlocking endless opportunities and fostering personal growth as you
-          pursue success.
+          unlocking endless opportunities.
         </p>
       </div>
 
       <div className="relative z-10 w-full overflow-hidden py-4 mb-24">
-        <div className="absolute top-0 bottom-0 left-0 w-24 bg-gradient-to-r from-[#030712] to-transparent z-20 pointer-events-none hidden sm:block" />
-        <div className="absolute top-0 bottom-0 right-0 w-24 bg-gradient-to-l from-[#030712] to-transparent z-20 pointer-events-none hidden sm:block" />
-
         <div className="flex w-max animate-marquee space-x-6 hover:[animation-play-state:paused]">
           {duplicatedCommunities.map((item, index) => (
             <div
               key={index}
-              className={`w-[290px] sm:w-[330px] p-6 rounded-2xl bg-gradient-to-br ${item.bgGradient} backdrop-blur-xl border border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.3)] flex items-center space-x-4 transition-all duration-300 hover:border-orange-400/50 hover:scale-[1.02]`}
+              className={`w-[290px] sm:w-[330px] p-6 rounded-2xl bg-gradient-to-br ${item.bgGradient} backdrop-blur-xl border border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.3)] flex items-center space-x-4 animate-float-bubble`}
+              style={{ animationDelay: `${(index % 4) * 0.8}s` }}
             >
               <div className="p-3.5 rounded-xl bg-gray-900/80 border border-white/10 shrink-0 shadow-inner">
                 {item.icon}
@@ -121,50 +119,33 @@ export default function OnlineCommunitySection() {
         </div>
       </div>
 
-      {/* --- Second Slider: Companies Where Our Learners Have Progressed --- */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 mb-12 text-center">
         <h2 className="text-2xl sm:text-4xl font-[MuseoModerno] tracking-tight mb-3">
-          Showcasing Solutions Built for Our {" "}
+          Showcasing Solutions Built for Our{" "}
           <span className="bg-gradient-to-r from-orange-400 via-rose-500 to-[#6150CF] bg-clip-text text-transparent">
             Valued Clients
           </span>
         </h2>
-        <p className="max-w-2xl mx-auto text-gray-300 text-sm sm:text-base font-normal leading-relaxed opacity-90">
-          Building Next-Generation Solutions for Fast-Growing Startups
-        </p>
       </div>
 
       <div className="relative z-10 w-full overflow-hidden py-4">
-        <div className="absolute top-0 bottom-0 left-0 w-24 bg-gradient-to-r from-[#030712] to-transparent z-20 pointer-events-none hidden sm:block" />
-        <div className="absolute top-0 bottom-0 right-0 w-24 bg-gradient-to-l from-[#030712] to-transparent z-20 pointer-events-none hidden sm:block" />
-
         <div className="flex w-max animate-marquee-reverse space-x-6 hover:[animation-play-state:paused]">
           {duplicatedCompanies.map((comp, index) => (
             <div
               key={index}
-              className="w-[200px] sm:w-[220px] h-[80px] rounded-xl bg-gray-950/60 backdrop-blur-md border border-white/10 shadow-[0_4px_20px_rgba(0,0,0,0.4)] flex items-center justify-center transition-all duration-300 hover:border-orange-400/50 hover:bg-gray-900/80 group overflow-hidden relative"
+              className="w-[200px] sm:w-[220px] h-[80px] rounded-xl bg-gray-950/60 backdrop-blur-md border border-white/10 flex items-center justify-center group overflow-hidden relative animate-float-bubble"
+              style={{ animationDelay: `${(index % 4) * 0.8 + 0.4}s` }}
             >
               <img
                 src={comp.image}
                 alt={comp.name}
                 className="w-full h-full object-contain p-2.5 opacity-80 group-hover:opacity-100 transition-opacity"
-                onError={(e) => {
-                  e.target.style.display = "none";
-                  e.target.nextSibling.style.display = "block";
-                }}
               />
-              <span
-                className="text-lg sm:text-xl font-bold tracking-wider text-gray-300 group-hover:text-white transition-colors"
-                style={{ display: "none" }}
-              >
-                {comp.logoText}
-              </span>
             </div>
           ))}
         </div>
       </div>
 
-      {/* Tailwind Custom Keyframes style injection */}
       <style>{`
         @keyframes marquee {
           0% { transform: translateX(0%); }
@@ -174,14 +155,17 @@ export default function OnlineCommunitySection() {
           0% { transform: translateX(-33.333%); }
           100% { transform: translateX(0%); }
         }
-        .animate-marquee {
-          display: flex;
-          animation: marquee 30s linear infinite;
+        @keyframes floatBubble {
+          0%, 100% {
+            transform: translateY(0px);
+          }
+          50% {
+            transform: translateY(-10px);
+          }
         }
-        .animate-marquee-reverse {
-          display: flex;
-          animation: marqueeReverse 30s linear infinite;
-        }
+        .animate-marquee { display: flex; animation: marquee 30s linear infinite; }
+        .animate-marquee-reverse { display: flex; animation: marqueeReverse 30s linear infinite; }
+        .animate-float-bubble { animation: floatBubble 3.5s ease-in-out infinite; }
       `}</style>
     </section>
   );

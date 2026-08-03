@@ -258,8 +258,6 @@
 // }
 
 
-
-
 import { useState } from "react";
 
 const faqData = [
@@ -345,16 +343,16 @@ const FaqItem = ({ item, index, isOpen, onClick }) => (
   >
     <button
       onClick={onClick}
-      className="w-full flex items-center gap-4 sm:gap-5 px-4 sm:px-6 py-4 sm:py-5 text-left"
+      className="w-full flex items-center gap-3.5 sm:gap-5 px-4 sm:px-6 py-4 sm:py-5 text-left cursor-pointer touch-manipulation"
     >
       <span
-        className={`shrink-0 w-8 h-8 sm:w-9 sm:h-9 rounded-full flex items-center justify-center font-nunito font-bold text-[13px] sm:text-[14px] transition-colors duration-300 ${
+        className={`shrink-0 w-7 h-7 sm:w-9 sm:h-9 rounded-full flex items-center justify-center font-nunito font-bold text-xs sm:text-sm transition-colors duration-300 ${
           isOpen ? "bg-[#EE8856] text-[#030E41]" : "bg-white/10 text-white/70"
         }`}
       >
         {String(index + 1).padStart(2, "0")}
       </span>
-      <span className="flex-1 font-nunito font-semibold text-white text-[14px] sm:text-[15px] leading-snug">
+      <span className="flex-1 font-nunito font-semibold text-white text-sm sm:text-[15px] leading-snug">
         {item.question}
       </span>
       <span className="shrink-0">
@@ -366,7 +364,7 @@ const FaqItem = ({ item, index, isOpen, onClick }) => (
       style={{ gridTemplateRows: isOpen ? "1fr" : "0fr" }}
     >
       <div className="overflow-hidden">
-        <p className="font-nunito text-[#D1D1D1] text-[13px] sm:text-[14px] leading-relaxed pl-12 sm:pl-[56px] pr-4 sm:pr-6 pb-4 sm:pb-6">
+        <p className="font-nunito text-[#D1D1D1] text-xs sm:text-sm leading-relaxed pl-11 sm:pl-[56px] pr-4 sm:pr-6 pb-4 sm:pb-6">
           {item.answer}
         </p>
       </div>
@@ -386,79 +384,75 @@ export default function FaqSection() {
   };
 
   return (
-    <section className="relative w-full min-h-[900px] overflow-hidden bg-[linear-gradient(180deg,#020E2B_0%,#1C2589_100%)] py-26 sm:py-20 lg:py-28">
+    <section className="relative w-full min-h-[900px] overflow-hidden bg-[linear-gradient(180deg,#020E2B_0%,#1C2589_100%)] pt-24 sm:pt-28 lg:pt-32 pb-16 sm:pb-20 lg:pb-28">
       {/* Blob 1 - orange/red glow, TOP-right */}
       <div
-        className="absolute pointer-events-none"
+        className="absolute pointer-events-none opacity-60 sm:opacity-90"
         style={{
-          width: "900px",
+          width: "min(900px, 120vw)",
           height: "1000px",
           right: "-250px",
           top: "-400px",
           background: "linear-gradient(265deg, #8F3439 0%, #04142B 100%)",
           filter: "blur(80px)",
-          opacity: "0.9",
         }}
         aria-hidden="true"
       />
 
       {/* Blob 2 - diagonal red-orange streak, BOTTOM-left */}
       <div
-        className="absolute pointer-events-none"
+        className="absolute pointer-events-none opacity-60 sm:opacity-85"
         style={{
-          width: "700px",
+          width: "min(700px, 120vw)",
           height: "1200px",
           bottom: "-500px",
           left: "-250px",
           transform: "rotate(-12.496deg)",
           background: "linear-gradient(188deg, #B9291D 0%, #EE8856 100%)",
           filter: "blur(80px)",
-          opacity: "0.85",
         }}
         aria-hidden="true"
       />
 
       {/* Blob 3 - #8F3439 glow, BOTTOM-left corner */}
       <div
-        className="absolute pointer-events-none"
+        className="absolute pointer-events-none opacity-60 sm:opacity-90"
         style={{
-          width: "800px",
+          width: "min(800px, 120vw)",
           height: "1000px",
           left: "-300px",
           bottom: "400px",
           background: "linear-gradient(265deg, #8F3439 0%, #04142B 100%)",
           filter: "blur(80px)",
-          opacity: "0.9",
         }}
         aria-hidden="true"
       />
 
       {/* Blob 4 - purple glow, TOP-left */}
       <div
-        className="absolute pointer-events-none"
+        className="absolute pointer-events-none opacity-50 sm:opacity-70"
         style={{
-          width: "600px",
+          width: "min(600px, 100vw)",
           height: "800px",
           left: "-200px",
           top: "-200px",
           background: "linear-gradient(135deg, #9747FF 0%, #1C2589 100%)",
           filter: "blur(90px)",
-          opacity: "0.7",
         }}
         aria-hidden="true"
       />
 
       {/* Content */}
-      <div className="relative z-10 w-full max-w-[1200px] mx-auto px-4 sm:px-9 sm:mt-16">
+      <div className="relative z-10 w-full max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-9">
         {/* Header */}
         <div className="text-center mb-10 sm:mb-14">
-          <span className="inline-block font-nunito font-semibold text-[16px] sm:text-[16px] tracking-[0.15em] uppercase text-[#EE8856] mb-3 sm:mb-4">
+          <span className="inline-block font-nunito font-semibold text-xs sm:text-base tracking-[0.15em] uppercase text-[#EE8856] mb-3 sm:mb-4">
             Got questions?
           </span>
-          <h2 className="font-museo font-normal text-white text-[38px] sm:text-[40px] lg:text-[56px] leading-tight">
+          <h2 className="font-museo font-normal text-white text-3xl sm:text-4xl lg:text-[56px] leading-tight font-[MuseoModerno]">
             Frequently Asked Questions
           </h2>
-          <p className="font-nunito text-white/70 text-[16px] sm:text-[17px] mt-2 sm:mt-3 px-2">
+          <p className="font-nunito text-white/70 text-sm sm:text-[17px] mt-2 sm:mt-3 px-2">
             The answers our community asks for most.
           </p>
         </div>
@@ -466,18 +460,19 @@ export default function FaqSection() {
         {/* FAQ list - row by row, 2 per row, FLEX with align-start */}
         <div className="flex flex-col gap-4 sm:gap-6">
           {faqData.map((row, rowIndex) => (
-            <div key={rowIndex} className="flex flex-col md:flex-row gap-4 sm:gap-6 items-start">
+            <div key={rowIndex} className="flex flex-col md:flex-row gap-4 sm:gap-6 items-stretch md:items-start">
               {row.map((item, colIndex) => {
                 const globalIndex = rowIndex * 2 + colIndex;
                 const isOpen = openIndex.row === rowIndex && openIndex.col === colIndex;
                 return (
-                  <FaqItem
-                    key={globalIndex}
-                    item={item}
-                    index={globalIndex}
-                    isOpen={isOpen}
-                    onClick={() => handleToggle(rowIndex, colIndex)}
-                  />
+                  <div key={globalIndex} className="w-full md:w-1/2 flex">
+                    <FaqItem
+                      item={item}
+                      index={globalIndex}
+                      isOpen={isOpen}
+                      onClick={() => handleToggle(rowIndex, colIndex)}
+                    />
+                  </div>
                 );
               })}
             </div>

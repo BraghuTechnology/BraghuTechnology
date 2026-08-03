@@ -1,5 +1,3 @@
-
-
 export default function WhyChooseUsSection() {
   const features = [
     {
@@ -53,42 +51,37 @@ export default function WhyChooseUsSection() {
   ];
 
   return (
-    <section className="py-24 bg-[url('/why-choose/why-choose.png')] bg-cover bg-center text-white relative overflow-hidden font-['Work_Sans']" id="why-braghu">
-
-      {/* Lighter background overlay */}
+    <section className="py-16 sm:py-24 bg-[url('/why-choose/why-choose.png')] bg-cover bg-center text-white relative overflow-hidden font-['Work_Sans']" id="why-braghu">
       <div className="absolute inset-0 bg-[#030712]/40 pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-3xl sm:text-5xl tracking-tight mb-4 font-[MuseoModerno]">
+        <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
+          <h2 className="text-2xl sm:text-4xl md:text-5xl tracking-tight mb-4 font-[MuseoModerno]">
             Why Partner With <span className="bg-gradient-to-r from-orange-400 via-rose-500 to-[#6150CF] bg-clip-text text-transparent">Braghu</span>?
           </h2>
-          <p className="text-gray-200 text-base sm:text-lg font-normal leading-relaxed">
+          <p className="text-gray-200 text-sm sm:text-base md:text-lg font-normal leading-relaxed px-2">
             We accelerate your digital transformation with <span className="text-blue-300 font-medium">innovative technology</span> solutions and expert engineering teams.
           </p>
         </div>
 
-        {/* Feature Cards Grid with narrower max width for smaller cards */}
-        <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-5">
+        {/* Feature Cards Grid */}
+        <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
           {features.map((feature, index) => (
             <div
               key={index}
-              className={`p-5 sm:p-6 rounded-2xl bg-gradient-to-br ${feature.bgGradient} backdrop-blur-md border ${feature.borderColor} shadow-[0_8px_32px_rgba(0,0,0,0.3)] transition-all duration-300 hover:scale-[1.01] flex flex-col justify-between`}
+              className={`p-5 sm:p-6 rounded-2xl bg-gradient-to-br ${feature.bgGradient} backdrop-blur-md border ${feature.borderColor} shadow-[0_8px_32px_rgba(0,0,0,0.3)] flex flex-col justify-between`}
             >
               <div>
-                {/* Icon Wrapper */}
                 <div className={`w-10 h-10 rounded-xl ${feature.iconBg} border flex items-center justify-center mb-4 shadow-inner`}>
                   {feature.icon}
                 </div>
 
-                {/* Card Title */}
-                <h3 className="text-lg sm:text-xl font-bold tracking-tight text-white mb-2">
+                <h3 className="text-base sm:text-xl font-bold tracking-tight text-white mb-2">
                   {feature.title}
                 </h3>
 
-                {/* Card Description */}
                 <p className="text-gray-200 text-xs sm:text-sm leading-relaxed">
                   {feature.description}
                 </p>
