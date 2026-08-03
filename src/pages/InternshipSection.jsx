@@ -1708,7 +1708,7 @@ export default function InternshipsSection() {
               }}
             >
               <img
-                src="/certificate.jpg"
+                src="/internship/certificate.jpg"
                 alt="Braghu Certificate of Completion"
                 className="w-full h-auto block"
               />

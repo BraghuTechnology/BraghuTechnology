@@ -29,12 +29,20 @@ export default function Navbar() {
                   className="h-full w-auto object-contain"
                 />
               </div>
-              <div className="h-2 sm:h-2.5 flex mt-3 items-center">
+              {/* <div className="h-2 sm:h-2.5 flex mt-3 items-center">
                 <img
                   src="/logo/logo3.png"
                   alt="Innovative Technology Solutions"
                   className="h-full w-auto object-contain opacity-95"
                 />
+              </div> */}
+              <div className="h-2 sm:h-2.5 flex mt-2 items-center">
+                <span
+                  className="h-full flex items-center text-md  tracking-wide uppercase opacity-95"
+                  style={{ color: "#D1D1D1" }}
+                >
+                  Innovative Technology Solutions
+                </span>
               </div>
             </div>
           </Link>
@@ -43,7 +51,9 @@ export default function Navbar() {
           <div className="hidden lg:flex flex-col items-end space-y-1 text-right mt-38">
             <div className="flex items-center space-x-2 px-3 pb-1 text-orange-400 font-medium text-sm">
               <span className="w-6 h-[2px] bg-orange-400 inline-block"></span>
-              <span className="font-['Work_Sans'] text-lg font-light">Menu</span>
+              <span className="font-['Work_Sans'] text-lg font-light">
+                Menu
+              </span>
             </div>
 
             <div className="flex flex-col items-end space-y-1 text-sm sm:text-base font-medium">
