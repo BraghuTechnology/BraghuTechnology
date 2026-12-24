@@ -14,7 +14,7 @@ export default function ExploreProjects() {
       description:
         "A specialized industrial showcase platform featuring custom facade engineering, structural glazing catalogues, sliding door systems, and automated quotation tools for commercial and residential contractors.",
       tags: ["React", "Node.js", "Tailwind CSS", "MongoDB"],
-      liveDemoUrl: "https://nandaaluminium.netlify.app/",
+      liveDemoUrl: "https://nandaaluminium.in/",
       imageUrl: "/projects/nanda.jpg",
       bgGradient: "from-cyan-600/20 to-slate-900/40",
     },

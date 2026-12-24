@@ -14,7 +14,7 @@
 //     id: 2,
 //     name: "Architectural Aluminium & Glass Solutions",
 //     niche: "A specialized industrial showcase platform featuring custom facade engineering, structural glazing catalogues, sliding door systems, and automated quotation tools for commercial and residential contractors.",
-//     link: "https://nandaaluminium.netlify.app/",
+//     link: "https://nandaaluminium.in/",
 //     image: "/projects/nanda.jpg",
 //   },
 //   {
@@ -341,7 +341,7 @@
 //     name: "Architectural Aluminium & Glass Solutions",
 //     niche:
 //       "A specialized industrial showcase platform featuring custom facade engineering, structural glazing catalogues, sliding door systems, and automated quotation tools for commercial and residential contractors.",
-//     link: "https://nandaaluminium.netlify.app/",
+//     link: "https://nandaaluminium.in/",
 //     image: "/projects/nanda.jpg",
 //   },
 //   {
@@ -682,7 +682,7 @@ const courses = [
     name: "Architectural Aluminium & Glass Solutions",
     niche:
       "A specialized industrial showcase platform featuring custom facade engineering, structural glazing catalogues, sliding door systems, and automated quotation tools for commercial and residential contractors.",
-    link: "https://nandaaluminium.netlify.app/",
+    link: "https://nandaaluminium.in/",
     image: "/projects/nanda.jpg",
   },
   {
