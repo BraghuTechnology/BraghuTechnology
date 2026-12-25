@@ -441,6 +441,9 @@ export default function Navbar() {
               <img
                 src="/logo/logo1.png"
                 alt="Braghu Logo"
+                width="275"
+                height="245"
+                style={{ maxWidth: "60px", maxHeight: "60px" }}
                 className="h-full w-auto object-contain"
               />
             </div>
@@ -450,6 +453,9 @@ export default function Navbar() {
                 <img
                   src="/logo/logo2.png"
                   alt="BRAGHU"
+                  width="634"
+                  height="104"
+                  style={{ maxWidth: "160px", maxHeight: "26px" }}
                   className="h-full w-auto object-contain"
                 />
               </div>

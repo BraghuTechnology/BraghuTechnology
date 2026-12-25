@@ -1,12 +1,10 @@
 
 import { Link } from "react-router-dom";
-import Navbar from "./Navbar";
 
 export default function Home() {
   return (
     <div className="min-h-screen text-white flex flex-col relative overflow-hidden bg-[url('/header/bg-section.jpeg')] bg-cover bg-center">
       <div className="absolute inset-0 bg-[#030712]/60 pointer-events-none" />
-      <Navbar />
 
       <main className="flex-grow flex items-center justify-start sm:justify-center px-4 sm:px-12 lg:px-16 pt-4 sm:pt-30 pb-6 sm:pb-12 relative z-10 w-full">
         <div className="max-w-7xl mx-auto w-full flex flex-col items-start sm:items-center text-left sm:text-center">
